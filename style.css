@@ -1,0 +1,98 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f4f4;
+}
+.top-division {
+    background-color: #333;
+    padding: 0.5em 0;
+}
+.top-division nav {
+    text-align: center;
+}
+.top-division a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.7em 2em;
+    margin: 0 0.7em;
+    font-size: 1.1em;
+    transition: background 0.2s;
+    border-radius: 4px 4px 0 0;
+    display: inline-block;
+}
+.top-division a:hover {
+    background-color: #444;
+}
+.top-division .active {
+    background-color: #007acc;
+    text-decoration: underline;
+    font-weight: bold;
+}
+.info-division {
+    background: #f4f4f4;
+    max-width: 600px;
+    margin: 2em auto;
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 1px 8px rgba(0,0, 0,0.06);
+    text-align: center;
+}
+.info-division h1 {
+    font-size: 2em;
+    margin-bottom: 1em;
+    font-weight: bold;
+}
+.libraryimg {
+    width: 80%;
+    max-width: 410px;
+    border-radius: 8px;
+    margin-top: 1em;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.14);
+}
+/* Table styling for books.jsp */
+.books-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+.books-table th, .books-table td {
+    border: 1px solid #ccc;
+    padding: 0.6em;
+    text-align: center;
+    background: #fff;
+}
+.books-table th {
+    background: #007acc;
+    color: #fff;
+}
+form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 0.2em;
+    font-weight: 500;
+}
+form input[type="text"],
+form input[type="email"],
+form input[type="date"] {
+    width: 95%;
+    padding: 0.4em;
+    margin-bottom: 1em;
+    border-radius: 4px;
+    border: 1px solid #bbb;
+    font-size: 1em;
+}
+form button[type="submit"] {
+    background: #007acc;
+    color: #fff;
+    padding: 0.7em 2em;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    font-weight: bold;
+}
+form button[type="submit"]:hover {
+    background: #005c99;
+}
